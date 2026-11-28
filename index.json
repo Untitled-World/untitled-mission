@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-mission",
+  "kind": "mission",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T07:41:55.493407+00:00",
+  "bundleCount": 2,
+  "fileCount": 8,
+  "totalBytes": 225354,
+  "files": [
+    {
+      "path": "beginner_mission/complete_icon/icon_complete_startDash_done.png",
+      "bundleName": "mission/beginner_mission/complete_icon",
+      "sha256": "3bc39ee8ee93b39a4f46c0c84ab8915a172c0abc8ccb57a0700ebe0c18582dc5",
+      "size": 25058,
+      "width": 424,
+      "height": 200
+    },
+    {
+      "path": "beginner_mission/complete_icon/icon_complete_startDash_default.png",
+      "bundleName": "mission/beginner_mission/complete_icon",
+      "sha256": "3bc39ee8ee93b39a4f46c0c84ab8915a172c0abc8ccb57a0700ebe0c18582dc5",
+      "size": 25058,
+      "width": 424,
+      "height": 200
+    },
+    {
+      "path": "event_mission/complete_icon/icon_complete_item_done.png",
+      "bundleName": "mission/event_mission/complete_icon",
+      "sha256": "84d80ba6d8884c741756aef9e78e1b5f4f0e77a4a6cecbde5e73d940c2b56d43",
+      "size": 23523,
+      "width": 368,
+      "height": 180
+    },
+    {
+      "path": "event_mission/complete_icon/icon_complete_item_default_300.png",
+      "bundleName": "mission/event_mission/complete_icon",
+      "sha256": "da37f6a26088ae2e212921949e8cf98d56e84c9b714950c7e8c27c0a8e9cfe8a",
+      "size": 32283,
+      "width": 368,
+      "height": 152
+    },
+    {
+      "path": "event_mission/complete_icon/icon_complete_item_done_300.png",
+      "bundleName": "mission/event_mission/complete_icon",
+      "sha256": "5a202381ee8e202cc8c6c888672045c616e52897c9f49a6997de901126bf37e4",
+      "size": 32162,
+      "width": 368,
+      "height": 152
+    },
+    {
+      "path": "event_mission/complete_icon/icon_complete_item_default.png",
+      "bundleName": "mission/event_mission/complete_icon",
+      "sha256": "c2a90440a988900c07f408d2b02739ed53d5ad60126dfb5621c5f618c46399de",
+      "size": 24118,
+      "width": 368,
+      "height": 180
+    },
+    {
+      "path": "event_mission/complete_icon/icon_complete_item_done_150.png",
+      "bundleName": "mission/event_mission/complete_icon",
+      "sha256": "7cd69860c573bfbc3ca35c0fc9ec7d80b222bce7f05b39d954c35bee7950389b",
+      "size": 31559,
+      "width": 368,
+      "height": 152
+    },
+    {
+      "path": "event_mission/complete_icon/icon_complete_item_default_150.png",
+      "bundleName": "mission/event_mission/complete_icon",
+      "sha256": "5d8b777741286f21505a9f9bf43940ba6c3c4e88c8863f2cfb3a20331b8e4b9a",
+      "size": 31593,
+      "width": 368,
+      "height": 152
+    }
+  ],
+  "bundles": [
+    {
+      "path": "bundles/mission/beginner_mission/complete_icon",
+      "bundleName": "mission/beginner_mission/complete_icon",
+      "sha256": "59d0f3369cfa19db1fce21588a454c5ac0ef71695d521a1ed03bdb7e05d116f3",
+      "size": 101236
+    },
+    {
+      "path": "bundles/mission/event_mission/complete_icon",
+      "bundleName": "mission/event_mission/complete_icon",
+      "sha256": "a907853f859309c1f519a08573484f8652dccf85ce7450be8f0cf59443a80854",
+      "size": 50319
+    }
+  ],
+  "bundleBytes": 151555
+}
