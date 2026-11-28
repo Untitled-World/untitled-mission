@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-mission",
+  "kind": "mission",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-mission/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-mission/",
+  "status": "ready"
+}
